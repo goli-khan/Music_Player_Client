@@ -1,0 +1,744 @@
+{
+  "playlist": {
+    "name": "Throwbacks",
+    "pid": 0,
+    "num_tracks": 10,
+    "tracks": [
+      {
+        "artist_name": "Missy Elliott",
+        "track_name": "Lose Control (feat. Ciara & Fat Man Scoop)",
+        "album_name": "The Cookbook",
+        "duration_ms": 226863,
+        "cover_image": "https://picsum.photos/seed/track001/300/300",
+        "genre": "Hip-Hop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Britney Spears",
+        "track_name": "Toxic",
+        "album_name": "In The Zone",
+        "duration_ms": 198800,
+        "cover_image": "https://picsum.photos/seed/track002/300/300",
+        "genre": "Pop",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Beyoncé",
+        "track_name": "Crazy In Love",
+        "album_name": "Dangerously In Love",
+        "duration_ms": 235933,
+        "cover_image": "https://picsum.photos/seed/track003/300/300",
+        "genre": "R&B",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Justin Timberlake",
+        "track_name": "Rock Your Body",
+        "album_name": "Justified",
+        "duration_ms": 267266,
+        "cover_image": "https://picsum.photos/seed/track004/300/300",
+        "genre": "Pop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Shaggy",
+        "track_name": "It Wasn't Me",
+        "album_name": "Hot Shot",
+        "duration_ms": 227600,
+        "cover_image": "https://picsum.photos/seed/track005/300/300",
+        "genre": "Reggae",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Usher",
+        "track_name": "Yeah!",
+        "album_name": "Confessions",
+        "duration_ms": 250373,
+        "cover_image": "https://picsum.photos/seed/track006/300/300",
+        "genre": "R&B",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Usher",
+        "track_name": "My Boo",
+        "album_name": "Confessions",
+        "duration_ms": 223440,
+        "cover_image": "https://picsum.photos/seed/track007/300/300",
+        "genre": "R&B",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "The Pussycat Dolls",
+        "track_name": "Buttons",
+        "album_name": "PCD",
+        "duration_ms": 225560,
+        "cover_image": "https://picsum.photos/seed/track008/300/300",
+        "genre": "Pop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Destiny's Child",
+        "track_name": "Say My Name",
+        "album_name": "The Writing's On The Wall",
+        "duration_ms": 271333,
+        "cover_image": "https://picsum.photos/seed/track009/300/300",
+        "genre": "R&B",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "OutKast",
+        "track_name": "Hey Ya! - Radio Mix / Club Mix",
+        "album_name": "Speakerboxxx/The Love Below",
+        "duration_ms": 235213,
+        "cover_image": "https://picsum.photos/seed/track010/300/300",
+        "genre": "Hip-Hop",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Nelly Furtado",
+        "track_name": "Promiscuous",
+        "album_name": "Loose",
+        "duration_ms": 242293,
+        "cover_image": "https://picsum.photos/seed/track011/300/300",
+        "genre": "Pop",
+        "is_favorite": false
+      }
+    ]
+  },
+  "playlist_2": {
+    "name": "Ausonomie",
+    "pid": 1,
+    "num_tracks": 10,
+    "tracks": [
+      {
+        "artist_name": "Survivor",
+        "track_name": "Eye of the Tiger",
+        "album_name": "Eye Of The Tiger",
+        "duration_ms": 243773,
+        "cover_image": "https://picsum.photos/seed/track012/300/300",
+        "genre": "Rock",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Daniel Tidwell",
+        "track_name": "Libera Me From Hell (Tengen Toppa Gurren Lagann)",
+        "album_name": "Versus Hollywood",
+        "duration_ms": 70294,
+        "cover_image": "https://picsum.photos/seed/track013/300/300",
+        "genre": "Metal",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Daniel Tidwell",
+        "track_name": "Pokémon Theme",
+        "album_name": "Versus Hollywood",
+        "duration_ms": 65306,
+        "cover_image": "https://picsum.photos/seed/track014/300/300",
+        "genre": "Metal",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Daniel Tidwell",
+        "track_name": "Concerning Hobbits (The Lord of the Rings)",
+        "album_name": "Versus Hollywood",
+        "duration_ms": 108532,
+        "cover_image": "https://picsum.photos/seed/track015/300/300",
+        "genre": "Metal",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Daniel Tidwell",
+        "track_name": "The Blood of Cuchulainn (The Boondock Saints)",
+        "album_name": "Versus Hollywood",
+        "duration_ms": 214268,
+        "cover_image": "https://picsum.photos/seed/track016/300/300",
+        "genre": "Metal",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Daniel Tidwell",
+        "track_name": "He's a Pirate (Pirates of the Caribbean)",
+        "album_name": "Versus Hollywood",
+        "duration_ms": 110219,
+        "cover_image": "https://picsum.photos/seed/track017/300/300",
+        "genre": "Metal",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Daniel Tidwell",
+        "track_name": "Very Bloody Tears (Castlevania II: Simon's Quest)",
+        "album_name": "Versus Video Games",
+        "duration_ms": 207520,
+        "cover_image": "https://picsum.photos/seed/track018/300/300",
+        "genre": "Metal",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Kaleptik",
+        "track_name": "U.N. Owen Was Her? (Remix)",
+        "album_name": "Video Game Remixes, Vol. 1",
+        "duration_ms": 226000,
+        "cover_image": "https://picsum.photos/seed/track019/300/300",
+        "genre": "Electronic",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Ben Foster",
+        "track_name": "I am the Doctor in Utah",
+        "album_name": "Doctor Who: Series 6",
+        "duration_ms": 104600,
+        "cover_image": "https://picsum.photos/seed/track020/300/300",
+        "genre": "Soundtrack",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Leslie Odom Jr.",
+        "track_name": "The Room Where It Happens",
+        "album_name": "Hamilton",
+        "duration_ms": 318214,
+        "cover_image": "https://picsum.photos/seed/track021/300/300",
+        "genre": "Soundtrack",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Christopher Jackson",
+        "track_name": "Right Hand Man",
+        "album_name": "Hamilton",
+        "duration_ms": 321696,
+        "cover_image": "https://picsum.photos/seed/track022/300/300",
+        "genre": "Soundtrack",
+        "is_favorite": false
+      }
+    ]
+  },
+  "playlist_3": {
+    "name": "Korean",
+    "pid": 2,
+    "num_tracks": 10,
+    "tracks": [
+      {
+        "artist_name": "Hoody",
+        "track_name": "Like You",
+        "album_name": "On And On",
+        "duration_ms": 212715,
+        "cover_image": "https://picsum.photos/seed/track023/300/300",
+        "genre": "K-Pop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Loco",
+        "track_name": "GOOD (feat. ELO)",
+        "album_name": "GOOD (feat. ELO)",
+        "duration_ms": 180006,
+        "cover_image": "https://picsum.photos/seed/track024/300/300",
+        "genre": "K-Hip-Hop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Park Kyung",
+        "track_name": "Inferiority Complex (feat. Eunha)",
+        "album_name": "Inferiority Complex",
+        "duration_ms": 204376,
+        "cover_image": "https://picsum.photos/seed/track025/300/300",
+        "genre": "K-Pop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Park Kyung",
+        "track_name": "Ordinary Love",
+        "album_name": "Ordinary Love (Feat.Park Boram)",
+        "duration_ms": 232866,
+        "cover_image": "https://picsum.photos/seed/track026/300/300",
+        "genre": "K-Pop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "BTS",
+        "track_name": "Spring Day",
+        "album_name": "You Never Walk Alone",
+        "duration_ms": 274097,
+        "cover_image": "https://picsum.photos/seed/track027/300/300",
+        "genre": "K-Pop",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Lovelyz",
+        "track_name": "Ah-Choo",
+        "album_name": "Lovelyz8",
+        "duration_ms": 218474,
+        "cover_image": "https://picsum.photos/seed/track028/300/300",
+        "genre": "K-Pop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "LEE HI",
+        "track_name": "BREATHE",
+        "album_name": "SEOULITE",
+        "duration_ms": 288992,
+        "cover_image": "https://picsum.photos/seed/track029/300/300",
+        "genre": "K-Pop",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "LEE HI",
+        "track_name": "FXXK WIT US",
+        "album_name": "SEOULITE",
+        "duration_ms": 217861,
+        "cover_image": "https://picsum.photos/seed/track030/300/300",
+        "genre": "K-Pop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Ailee",
+        "track_name": "I Will Show You",
+        "album_name": "U&I",
+        "duration_ms": 234106,
+        "cover_image": "https://picsum.photos/seed/track031/300/300",
+        "genre": "K-Pop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Miso",
+        "track_name": "Take Me",
+        "album_name": "Take Me",
+        "duration_ms": 257647,
+        "cover_image": "https://picsum.photos/seed/track032/300/300",
+        "genre": "R&B",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Zion.T",
+        "track_name": "꺼내 먹어요 (Eat)",
+        "album_name": "꺼내 먹어요 (Eat) - Single",
+        "duration_ms": 161624,
+        "cover_image": "https://picsum.photos/seed/track033/300/300",
+        "genre": "R&B",
+        "is_favorite": true
+      }
+    ]
+  },
+"playlist_4": {
+    "name": "90s",
+    "pid": 3,
+    "num_tracks": 12,
+    "tracks": [
+      {
+        "artist_name": "The Smashing Pumpkins",
+        "track_name": "Tonight, Tonight",
+        "album_name": "Mellon Collie and the Infinite Sadness",
+        "duration_ms": 254626,
+        "cover_image": "https://picsum.photos/seed/track034/300/300",
+        "genre": "Rock",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Oasis",
+        "track_name": "Wonderwall - Remastered",
+        "album_name": "(What's The Story) Morning Glory? [Remastered]",
+        "duration_ms": 258773,
+        "cover_image": "https://picsum.photos/seed/track035/300/300",
+        "genre": "Britpop",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Aerosmith",
+        "track_name": "I Don't Want to Miss a Thing",
+        "album_name": "I Don't Want To Miss A Thing",
+        "duration_ms": 299760,
+        "cover_image": "https://picsum.photos/seed/track036/300/300",
+        "genre": "Rock",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Natalie Merchant",
+        "track_name": "Jealousy - Remastered Single Version",
+        "album_name": "Retrospective 1990-2005",
+        "duration_ms": 164053,
+        "cover_image": "https://picsum.photos/seed/track037/300/300",
+        "genre": "Alternative",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "TLC",
+        "track_name": "Waterfalls",
+        "album_name": "Crazysexycool",
+        "duration_ms": 279506,
+        "cover_image": "https://picsum.photos/seed/track038/300/300",
+        "genre": "R&B",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "The Smashing Pumpkins",
+        "track_name": "1979",
+        "album_name": "Mellon Collie and the Infinite Sadness",
+        "duration_ms": 266200,
+        "cover_image": "https://picsum.photos/seed/track039/300/300",
+        "genre": "Rock",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Natalie Imbruglia",
+        "track_name": "Torn",
+        "album_name": "Left Of The Middle",
+        "duration_ms": 244666,
+        "cover_image": "https://picsum.photos/seed/track040/300/300",
+        "genre": "Pop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Lisa Loeb & Nine Stories",
+        "track_name": "Stay",
+        "album_name": "Tails",
+        "duration_ms": 183716,
+        "cover_image": "https://picsum.photos/seed/track041/300/300",
+        "genre": "Pop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Toni Braxton",
+        "track_name": "Breathe Again",
+        "album_name": "Toni Braxton",
+        "duration_ms": 269173,
+        "cover_image": "https://picsum.photos/seed/track042/300/300",
+        "genre": "R&B",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Sarah McLachlan",
+        "track_name": "Angel",
+        "album_name": "Surfacing",
+        "duration_ms": 266026,
+        "cover_image": "https://picsum.photos/seed/track043/300/300",
+        "genre": "Pop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "The Verve",
+        "track_name": "Bitter Sweet Symphony",
+        "album_name": "Urban Hymns",
+        "duration_ms": 357266,
+        "cover_image": "https://picsum.photos/seed/track044/300/300",
+        "genre": "Britpop",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Soul Asylum",
+        "track_name": "Runaway Train",
+        "album_name": "Grave Dancers Union",
+        "duration_ms": 265866,
+        "cover_image": "https://picsum.photos/seed/track045/300/300",
+        "genre": "Rock",
+        "is_favorite": false
+      }
+    ]
+  },
+  "playlist_5": {
+    "name": "Pop",
+    "pid": 4,
+    "num_tracks": 11,
+    "tracks": [
+      {
+        "artist_name": "Willie Nelson",
+        "track_name": "Highwayman",
+        "album_name": "Nashville Rebel",
+        "duration_ms": 182973,
+        "cover_image": "https://picsum.photos/seed/track046/300/300",
+        "genre": "Country",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "The Cadillac Three",
+        "track_name": "Drunk Like You",
+        "album_name": "Bury Me In My Boots",
+        "duration_ms": 208453,
+        "cover_image": "https://picsum.photos/seed/track047/300/300",
+        "genre": "Country",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Chris Lane",
+        "track_name": "Fix",
+        "album_name": "Girl Problems",
+        "duration_ms": 190240,
+        "cover_image": "https://picsum.photos/seed/track048/300/300",
+        "genre": "Country Pop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Travis Tritt",
+        "track_name": "It's A Great Day To Be Alive",
+        "album_name": "Down The Road I Go",
+        "duration_ms": 241533,
+        "cover_image": "https://picsum.photos/seed/track049/300/300",
+        "genre": "Country",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Alan Jackson",
+        "track_name": "Chattahoochee - Extended Mix",
+        "album_name": "16 Biggest Hits",
+        "duration_ms": 237266,
+        "cover_image": "https://picsum.photos/seed/track050/300/300",
+        "genre": "Country",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Wheeler Walker Jr.",
+        "track_name": "Eatin' Pussy/Kickin' Ass",
+        "album_name": "Redneck Shit",
+        "duration_ms": 191520,
+        "cover_image": "https://picsum.photos/seed/track051/300/300",
+        "genre": "Country",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Whiskey Myers",
+        "track_name": "Ballad Of A Southern Man",
+        "album_name": "Firewater",
+        "duration_ms": 220186,
+        "cover_image": "https://picsum.photos/seed/track052/300/300",
+        "genre": "Southern Rock",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Jason Boland & The Stragglers",
+        "track_name": "Somewhere Down in Texas",
+        "album_name": "Pearl Snaps",
+        "duration_ms": 353653,
+        "cover_image": "https://picsum.photos/seed/track053/300/300",
+        "genre": "Country",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Cody Johnson",
+        "track_name": "Diamond In My Pocket",
+        "album_name": "A Different Day",
+        "duration_ms": 196906,
+        "cover_image": "https://picsum.photos/seed/track054/300/300",
+        "genre": "Country",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Merle Haggard",
+        "track_name": "I'm Bringin' Home Good News",
+        "album_name": "The Best Of The Capitol Years",
+        "duration_ms": 169040,
+        "cover_image": "https://picsum.photos/seed/track055/300/300",
+        "genre": "Classic Country",
+        "is_favorite": false
+      }
+    ]
+  },
+  "playlist_6": {
+    "name": "VIBE",
+    "pid": 5,
+    "num_tracks": 11,
+    "tracks": [
+      {
+        "artist_name": "Natural Self",
+        "track_name": "In the morning - Version",
+        "album_name": "Hôtel Costes 12",
+        "duration_ms": 236746,
+        "cover_image": "https://picsum.photos/seed/track056/300/300",
+        "genre": "Chillout",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Spoon",
+        "track_name": "I Turn My Camera On",
+        "album_name": "Gimme Fiction",
+        "duration_ms": 212026,
+        "cover_image": "https://picsum.photos/seed/track057/300/300",
+        "genre": "Indie Rock",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Dido",
+        "track_name": "Honestly Ok",
+        "album_name": "No Angel",
+        "duration_ms": 278773,
+        "cover_image": "https://picsum.photos/seed/track058/300/300",
+        "genre": "Trip-Hop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Michna",
+        "track_name": "Believe In It",
+        "album_name": "Magic Monday",
+        "duration_ms": 214106,
+        "cover_image": "https://picsum.photos/seed/track059/300/300",
+        "genre": "Electronic",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Pretty Lights",
+        "track_name": "Finally Moving",
+        "album_name": "Taking up Your Precious Time",
+        "duration_ms": 277975,
+        "cover_image": "https://picsum.photos/seed/track060/300/300",
+        "genre": "Electronic",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Erykah Badu",
+        "track_name": "On & On",
+        "album_name": "Baduizm",
+        "duration_ms": 226133,
+        "cover_image": "https://picsum.photos/seed/track061/300/300",
+        "genre": "Neo-Soul",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Kavinsky",
+        "track_name": "Nightcall",
+        "album_name": "Nightcall",
+        "duration_ms": 258413,
+        "cover_image": "https://picsum.photos/seed/track062/300/300",
+        "genre": "Synthwave",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Little Dragon",
+        "track_name": "Twice",
+        "album_name": "Little Dragon",
+        "duration_ms": 186186,
+        "cover_image": "https://picsum.photos/seed/track063/300/300",
+        "genre": "Indie Pop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Jens Buchert",
+        "track_name": "The Vortex",
+        "album_name": "Interstellar",
+        "duration_ms": 326055,
+        "cover_image": "https://picsum.photos/seed/track064/300/300",
+        "genre": "Ambient",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Zero 7",
+        "track_name": "In The Waiting Line",
+        "album_name": "Simple Things",
+        "duration_ms": 271520,
+        "cover_image": "https://picsum.photos/seed/track065/300/300",
+        "genre": "Downtempo",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Lotus",
+        "track_name": "Mandarine Girl",
+        "album_name": "A More Hands",
+        "duration_ms": 253515,
+        "cover_image": "https://picsum.photos/seed/track066/300/300",
+        "genre": "Jam Band",
+        "is_favorite": false
+      }
+    ]
+  },
+  "playlist_7": {
+    "name": "sleep",
+    "pid": 6,
+    "num_tracks": 11,
+    "tracks": [
+      {
+        "artist_name": "Ruth B.",
+        "track_name": "Lost Boy",
+        "album_name": "Safe Haven",
+        "duration_ms": 276066,
+        "cover_image": "https://picsum.photos/seed/track067/300/300",
+        "genre": "Pop",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Cam",
+        "track_name": "Burning House",
+        "album_name": "Untamed",
+        "duration_ms": 231333,
+        "cover_image": "https://picsum.photos/seed/track068/300/300",
+        "genre": "Country",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Rob Thomas",
+        "track_name": "Little Wonders - Radio Version",
+        "album_name": "cradlesong",
+        "duration_ms": 225506,
+        "cover_image": "https://picsum.photos/seed/track069/300/300",
+        "genre": "Pop Rock",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Jeffrey James",
+        "track_name": "Carry You",
+        "album_name": "I'm Wide Awake",
+        "duration_ms": 204693,
+        "cover_image": "https://picsum.photos/seed/track070/300/300",
+        "genre": "Indie Pop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Oh Wonder",
+        "track_name": "Lose It",
+        "album_name": "Oh Wonder",
+        "duration_ms": 229934,
+        "cover_image": "https://picsum.photos/seed/track071/300/300",
+        "genre": "Indie Pop",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Jasmine Thompson",
+        "track_name": "Willow",
+        "album_name": "Under the Willow Tree",
+        "duration_ms": 209781,
+        "cover_image": "https://picsum.photos/seed/track072/300/300",
+        "genre": "Pop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Gabrielle Aplin",
+        "track_name": "Salvation",
+        "album_name": "English Rain",
+        "duration_ms": 248506,
+        "cover_image": "https://picsum.photos/seed/track073/300/300",
+        "genre": "Folk Pop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Christina Perri",
+        "track_name": "A Thousand Years",
+        "album_name": "A Thousand Years",
+        "duration_ms": 285120,
+        "cover_image": "https://picsum.photos/seed/track074/300/300",
+        "genre": "Pop",
+        "is_favorite": true
+      },
+      {
+        "artist_name": "Molly Kate Kestner",
+        "track_name": "His Daughter",
+        "album_name": "His Daughter",
+        "duration_ms": 357153,
+        "cover_image": "https://picsum.photos/seed/track075/300/300",
+        "genre": "Pop",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Katy McAllister",
+        "track_name": "Another Empty Bottle",
+        "album_name": "Katy Mac Throwbacks EP",
+        "duration_ms": 228919,
+        "cover_image": "https://picsum.photos/seed/track076/300/300",
+        "genre": "Acoustic",
+        "is_favorite": false
+      },
+      {
+        "artist_name": "Joseph Vincent",
+        "track_name": "Can't Help Falling In Love",
+        "album_name": "Can't Help Falling In Love",
+        "duration_ms": 129434,
+        "cover_image": "https://picsum.photos/seed/track077/300/300",
+        "genre": "Acoustic",
+        "is_favorite": true
+      }
+    ]
+  }
+}

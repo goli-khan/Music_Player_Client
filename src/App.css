@@ -1,0 +1,143 @@
+@import url("https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", ui-sans-serif, sans-serif;
+
+  /* inside element */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+
+  /* between elements */
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+
+  /* between sections*/
+  --spacing-xl: 20px;
+  --spacing-2xl: 24px;
+
+  /* page edge */
+  --spacing-3xl: 32px;
+  --spacing-4xl: 40px;
+
+  /* large gaps */
+  --spacing-5xl: 64px;
+  --spacing-6xl: 80px;
+
+  /* Extra Spacing */
+  --spacing-touch: 48px;
+  --spacing-nav: 224px;
+
+  /* ------------------------------------------------------
+     TYPOGRAPHY — 4 sizes, 2 weights. That's the whole system.
+  ------------------------------------------------------ */
+  /* TYPOGRAPHY */
+  --font-weight-normal: 400; /* body text, nav links, footer links*/
+  --font-weight-semibold: 600; /* subheadings, buttons, labels*/
+
+  --text-heading: 2rem; /* 36px — hero title, brand (1 per page)*/
+  --text-heading--line-height: 1.2; /* tight for large display text*/
+  --text-heading--letter-spacing: -0.02em; /* tight is correct for big text*/
+
+  --text-subhead: 1.25rem; /* 20px — card titles, section heads  */
+  --text-subhead--line-height: 1.4; /* balanced for titles*/
+  --text-subhead--letter-spacing: -0.01em; /* slightly tight feels modern*/
+
+  --text-body: 1rem; /* 14px — card text, links, lists*/
+  --text-body--line-height: 1.6;
+  --text-body--letter-spacing: 0;
+
+  --text-subbody: 0.975rem; /* 14px — card text, links, lists*/
+  --text-subbody--line-height: 1.5;
+  --text-subbody--letter-spacing: 0;
+
+  --text-label: 0.75rem; /* 12px — badges, tags, pills*/
+  --text-label--line-height: 1rem;
+  --text-label--letter-spacing: 0.06em;
+
+  --text-sublabel: 0.625rem; /* 12px — badges, tags, pills*/
+  --text-sublabel--line-height: 0.833rem;
+  --text-sublabel--letter-spacing: 0.03em;
+
+  /* ------------------------------------------------------
+     BORDER RADIUS
+  ------------------------------------------------------ */
+
+  --radius-none: 0px; /* sharp corners */
+  --radius-xs: 4px; /* subtle rounding — small chips */
+  --radius-sm: 8px; /* cards, containers */
+  --radius-md: 12px; /* slightly rounder cards */
+  --radius-lg: 16px; /* large chips, tags */
+  --radius-xl: 28px; /* buttons — pill-like but not full pill */
+  --radius-circle: 9999px; /* avatars, play buttons, full circles */
+
+  /* ------------------------------------------------------
+     SHADOWS
+  ------------------------------------------------------ */
+
+  --shadow-none: none;
+  --shadow-float: 0 4px 24px 0 rgba(0, 0, 0, 0.1); /* modals, dropdowns only */
+
+  /* ------------------------------------------------------
+     COLORS
+  ------------------------------------------------------ */
+
+  --color-ink: #ffffff; /* Dark dominant color for text/buttons */
+  --color-paper: #181818; /* Light background color for page/cards */
+  --color-surface: #212121; /* Soft grey for section backgrounds/hovers */
+  --color-border: #2e2e2e; /* Clean dividers and card borders */
+  --color-muted: #888888; /* Secondary text color */
+  --color-accent: #ee10b0; /* Active links or primary CTAs */
+  --color-accent-secondary: #0e9eef; /* Active links or primary CTAs */
+
+  /* LABEL BADGE COLORS */
+  /* --color-label-: rgb(213, 179, 255); */
+  /* --color-label-: rgb(255, 131, 137); */
+
+  /* ------------------------------------------------------
+     BREAKPOINTS — 2 only. Don't add more unless critical.
+
+       md → tablet and above  (768px)
+       lg → desktop and above (1024px)
+  ------------------------------------------------------ */
+
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+}
+
+/* ============================================================
+   USAGE REFERENCE — copy this comment into your components
+
+   SPACING:
+     inside element    → p-xs  or  p-sm       (4px / 6px)
+     between elements  → gap-md or  gap-lg    (8px / 12px)
+     between sections  → py-xl or  py-2xl     (16px / 24px)
+     page edge         → px-3xl               (32px)
+
+   TYPOGRAPHY:
+     <span class="text-label font-semibold tracking-[--letter-spacing-label] uppercase">
+     <p    class="text-body  font-normal">
+     <h2   class="text-subhead font-semibold">
+     <h1   class="text-heading font-semibold">   ← ONE per page only
+
+   COLORS:
+     bg-ink      text-paper     ← dark button
+     bg-paper    text-ink       ← page / card
+     bg-surface                 ← section bg / hover
+     border-border              ← card border / divider
+     text-muted                 ← secondary text
+     text-accent                ← active link / CTA only
+
+   RADIUS:
+     rounded-none  ← Ableton (sharp)
+     rounded-pill  ← buttons only
+
+   SHADOW:
+     Use border-border on cards, NOT shadow-float.
+     shadow-float → modals and dropdowns only.
+============================================================ */
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
